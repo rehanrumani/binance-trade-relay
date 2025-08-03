@@ -1,1 +1,1 @@
-web: gunicorn render_app:app
+gunicorn render_app:app
